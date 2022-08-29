@@ -1,0 +1,1 @@
+The Af2NetConnection object manages a bidirectional connection between the Web Browser and a server, which lets you connect to Affluxis Communication Server. The Affluxis Communication Server enables you to share audio, video, and data using the Real-Time Messaging Protocol Secure (RTMPS).
