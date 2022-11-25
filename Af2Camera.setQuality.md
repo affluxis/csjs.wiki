@@ -2,7 +2,7 @@
 `activeCamera.setQuality(bandwidth)`
 
 **Parameters**  
-`bandwidth` - An integer that specifies the maximum amount of bandwidth the current outgoing video feed can use, in bytes per second. The default value is 16384.
+`bandwidth` - An integer that specifies the maximum amount of bandwidth the current outgoing video feed can use, in bytes per second. The default value is 125000 KB/s, 1 Mbps.
 
 **Description**  
 Method; sets the maximum amount of bandwidth per second or the required picture quality of the current outgoing video feed. This method is generally applicable only if you are transmitting video to the server.
