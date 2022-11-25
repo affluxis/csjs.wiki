@@ -2,8 +2,8 @@
 `activeCamera.setMode(width, height, fps)`
 
 **Parameters**  
-`width` - The requested capture width, in pixels. The default value is 160.  
-`height` - The requested capture height, in pixels. The default value is 160.  
+`width` - The requested capture width, in pixels. The default value is 800.  
+`height` - The requested capture height, in pixels. The default value is 600.  
 `fps` - The requested rate at which the camera should capture data, in frames per second. The default value is 30.
 
 **Description**  
