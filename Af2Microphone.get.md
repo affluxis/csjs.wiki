@@ -18,4 +18,4 @@ The following example lets the user specify the default microphone.
 `myMic = Af2Microphone.get();`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2Microphone.index](https://github.com/affluxis/af2_cscjs/wiki/Af2Microphone.index), [Af2Microphone.names](https://github.com/affluxis/af2_cscjs/wiki/Af2Microphone.names), 
