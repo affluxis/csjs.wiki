@@ -13,8 +13,8 @@ Method; returns a reference to a Af2Camera object for capturing video. To actual
 **Example**  
 The following example captures and displays video locally within a `Af2Video` object named `myVid`.
 
-`myCam = Af2Camera.get();`. 
+`myCam = Af2Camera.get();`  
 `myVid.attachVideo(myCam);`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2Camera.index](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.index), [Af2Camera.names](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.names), [Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), 
