@@ -1,4 +1,4 @@
-The Af2NetConnection object manages a bidirectional connection between the Web Browser and a server, which lets you connect to Affluxis Communication Server. The Affluxis Communication Server enables you to share audio, video, and data using the Real-Time Messaging Protocol Secure (RTMPS). For information on using Flash with Affluxis Communication Server, see the following entries in addition to Af2NetConnection:
+The Af2NetConnection object manages a bidirectional connection between the client and a server, which lets you connect to the server. The server enables you to share audio, video, and data using a secure protocol. For information on using the server, see the following entries in addition to Af2NetConnection:
 
 * Af2NetStream (object)—for any rich-media communication
 * Af2Camera (object)—for capturing and transmitting video
