@@ -10,4 +10,4 @@ The following example displays camera's bandwidth.
 `console.log(myCam.bandwidth);`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect)
+[Af2Camera.setQuality](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setQuality)
