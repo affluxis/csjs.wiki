@@ -10,4 +10,4 @@ The following example sets the fps rate of the active camera, `myCam.fps`.
 `myCam.setMode(800, 600, 30);`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect)
+[Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode)
