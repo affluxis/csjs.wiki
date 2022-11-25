@@ -10,4 +10,4 @@ The following line of code displays the current width value.
 `console.log(myCam.width);`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), [Af2Camera.height](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.height)
