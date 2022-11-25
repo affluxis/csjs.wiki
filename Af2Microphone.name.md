@@ -11,4 +11,4 @@ The following example displays the name of the default microphone in the Console
 `console.log('The microphone name is: ' + myMic.name);`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2Microphone.get](https://github.com/affluxis/af2_cscjs/wiki/Af2Microphone.get), [Af2Microphone.names](https://github.com/affluxis/af2_cscjs/wiki/Af2Microphone.names)
