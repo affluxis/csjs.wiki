@@ -12,7 +12,7 @@ Event handler; invoked when a server responds with a message.
 **Example**  
 The following example writes data about the result of a server-to-client (return) call.
 
-`reconnection.onResult = function(info) {`  
+`connection.onResult = function(info) {`  
   `log += 'Application status.\n';`  
   `log += 'Method: ' + info.method + '\n';`  
   `log += 'Application: ' + info.application + '\n';`  
