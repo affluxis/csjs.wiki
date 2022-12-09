@@ -15,4 +15,4 @@ The following `disconnect()` function stops the published stream, then calls `Af
 `}`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2NetConnection.connect](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.connect), [Af2NetConnection.onStatus](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.onStatus), 
