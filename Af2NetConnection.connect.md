@@ -27,4 +27,4 @@ The following example connects to the `funAndGames` application on the server.
 `con.connect('subdomain.domain.com/funAndGames');`
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2NetConnection.onStatus](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.onStatus)
+[Af2NetConnection.close](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.close), [Af2NetConnection.onStatus](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.onStatus)
