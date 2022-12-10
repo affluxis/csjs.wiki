@@ -10,20 +10,20 @@ Method; starts capturing video from the specified source, or stops capturing if 
 **Example**  
 The following function publishes a stream containing the camera output.
 
-function pubLive() {  
-  // Create a new source stream.  
-  srcStream = new Af2NetStream(connection);  
-  // Attach the camera activity to the source stream. This  
-  // call causes a warning message to show which service is  
-  // requesting access. It also gives the user the option of  
-  // not sending the camera activity to the server.  
-  srcStream.attachVideo(myCam);  
-  // Get the stream name from the user input.  
-  mySubj=subject;  
-  // Assuming the user named the stream ’webCamStream’,  
-  // publish the live camera activity as 'webCamStream'.  
-  srcStream.publish(mySubj);  
-}
+`function pubLive() {`  
+  `// Create a new source stream.`  
+  `srcStream = new Af2NetStream(connection);`  
+  `// Attach the camera activity to the source stream. This`  
+  `// call causes a warning message to show which service is`  
+  `// requesting access. It also gives the user the option of`  
+  `// not sending the camera activity to the server.`  
+  `srcStream.attachVideo(myCam);`  
+  `// Get the stream name from the user input.`  
+  `mySubj = subject;`  
+  `// Assuming the user named the stream ’webCamStream’,`  
+  `// publish the live camera activity as 'webCamStream'.`  
+  `srcStream.publish(mySubj);`  
+`}`
 
 **See also**  
 [Af2Camera (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera-(object)), [Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), 
