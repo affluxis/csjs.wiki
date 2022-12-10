@@ -9,15 +9,19 @@ The Af2NetStream object opens a one-way streaming connection between the client 
 Multiple streams can be open simultaneously over one connection, but each stream either publishes or plays. To publish and play over a single connection, open two streams over the connection, as shown in the following example. This example publishes audio and video data in real time on one stream and plays it back on another stream on the same client, through the same connection.
 
 // These lines begin broadcasting
-nc = new NetConnection(); // create connection object nc.connect("rtmp://mySvr.myDomain.com/App"); // connect to server
-ns = new NetStream(nc); ns.attachAudio(Microphone.get()); ns.attachVideo(Camera.get()); ns.publish("todays_news");
-// open stream within // capture audio
-// capture video
-// begin broadcasting
-connection
-the broadcast
-// These lines open a stream to play the video portion of // inside a Video object named myVideoArea.
-// The audio is played through the standard
-// need to issue a separate command to hear
-ns2 = new NetStream(nc); // open another myVideoArea.attachVideo(ns2); // specify where to display video ns2.play("todays_news"); // play uses the same name as publish, above
+nc = new Af2NetConnection(); // create connection object
+nc.connect('subdomain.domain.com/App'); // connect to server
+ns = new Af2NetStream(nc); // open stream within connection
+ns.attachAudio(Af2Microphone.get()); // capture audio
+ns.attachVideo(Camera.get()); // capture video
+ns.publish('todays_news'); // begin broadcasting
 
+// These lines open a stream to play the video portion of the broadcast
+// inside a Video object named myVideoArea.
+// The audio is played through the standard output device - you don't
+// need to issue a separate command to hear the audio.
+ns2 = new Af2NetStream(nc); // open another stream over the same connectionn
+rndr = ns2.getRenderer(); // get playback video feed
+ns2.play('todays_news'); // play uses the same name as publish, above
+
+In the previous example, note that the publisher calls an `attachVideo` method. The publisher calls `Af2NetStream.attachVideo` to connect a video feed to a stream. The subscriber calls `Af2NetStream.getRenderer` to get playback video feed; the incoming video is displayed inside this object. Note also that although the publisher calls an `attachAudio` method, the subscriber does not. This is because audio sent through a stream is played through the subscriber’s standard audio output device by default; the subscriber doesn’t have to attach the incoming audio to an object.
