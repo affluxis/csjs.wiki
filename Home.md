@@ -2,7 +2,7 @@ This document is designed to be used in conjunction with the information in the 
 
 **Note**  
 Due to platform limitations/peculiarities, the following rules apply:  
-- Only one level of application instance is supported.
+- Only one level of application instance is supported with Af2NetConnection.
 
 Due to non-desktop platform limitations/peculiarities, the following rules apply:  
 - Only a single instance of Af2Video with Af2Camera may be used.
