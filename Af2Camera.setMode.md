@@ -15,4 +15,4 @@ The following example sets the width, height, and fps based on the user’s inpu
 `myCam.setMode(640, 480, 30);`
 
 **See also**  
-[Af2Camera.fps](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.fps), [Af2Camera.height](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.height), [Af2Camera.width](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.width), 
+[Af2Camera.fps](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.fps), [Af2Camera.height](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.height), [Af2Camera.width](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.width), [Af2NetStream.attachVideo](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.attachVideo)
