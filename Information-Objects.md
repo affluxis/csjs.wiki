@@ -7,12 +7,12 @@ The Af2NetConnection, Af2NetStream, and Af2SharedObject objects provide an onSta
 `Af2NetConnection.Connect.Success`, status, The connection attempt succeeded.
 
 **Af2NetStream information objects**  
-`Af2NetStream.Buffer.Empty`, status, Data is not being received quickly enough to fill the buffer. Data flow will be interrupted until the buffer refills.
-`Af2NetStream.Pause.Notify`, status, The subscriber has paused playback.
-`Af2NetStream.Play.Failed`, error, An error has occurred in playback for a reason other than those listed elsewhere in this table, such as the subscriber not having read access.
-`Af2NetStream.Play.Start`, status, Playback has started.
-`Af2NetStream.Play.Stop`, status, Playback has stopped.
-`Af2NetStream.Play.StreamNotFound`, error, The client tried to play a live stream that does not exist.
-`Af2NetStream.Publish.BadName`, error, The client tried to publish a stream that is already being published by someone else.
-`Af2NetStream.Publish.Start`, status, Publishing has started.
+`Af2NetStream.Buffer.Empty`, status, Data is not being received quickly enough to fill the buffer. Data flow will be interrupted until the buffer refills.  
+`Af2NetStream.Pause.Notify`, status, The subscriber has paused playback.  
+`Af2NetStream.Play.Failed`, error, An error has occurred in playback for a reason other than those listed elsewhere in this table, such as the subscriber not having read access.  
+`Af2NetStream.Play.Start`, status, Playback has started.  
+`Af2NetStream.Play.Stop`, status, Playback has stopped.  
+`Af2NetStream.Play.StreamNotFound`, error, The client tried to play a live stream that does not exist.  
+`Af2NetStream.Publish.BadName`, error, The client tried to publish a stream that is already being published by someone else.  
+`Af2NetStream.Publish.Start`, status, Publishing has started.  
 `Af2NetStream.Unpublish.Success`, status, Publishing has stopped.
