@@ -18,4 +18,4 @@ The following examples show some ways to use this method to play back live strea
 `dstStream.play('stephen');`
 
 **See also**  
-[Af2NetStream.close](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.close), 
+[Af2NetStream.close](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.close), [Af2NetStream.publish](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.publish)
