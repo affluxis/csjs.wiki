@@ -30,4 +30,4 @@ The following example shows how to publish and then play back a stream.
 `srcStream.play('stephen');`
 
 **See also**  
-[Af2NetConnection.connect](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.connect), [Af2NetStream.play](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.play), 
+[Af2NetConnection.connect](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.connect), [Af2NetStream.play](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.play), [Af2NetStream.getRenderer](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.getRenderer)
