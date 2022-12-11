@@ -6,3 +6,5 @@ The Af2NetConnection, Af2NetStream, and Af2SharedObject objects provide an onSta
 `NetConnection.Connect.Rejected`, error, The client does not have permission to connect to the application, or the application expected different parameters from those that were passed, or the application specifically rejected the client. This information object also has an `application` property, which contains the value returned by the `Af2Application.rejectConnection` server-side method.  
 `Af2NetConnection.Connect.Success`, status, The connection attempt succeeded.
 
+**Af2NetStream information objects**  
+`Af2NetConnection.Connect.Closed`, status, The connection was successfully closed.  
