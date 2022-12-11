@@ -3,7 +3,7 @@
 
 **Parameters**  
 `whatToPublish` - A string that identifies the stream. If you pass `false` or an empty string, the publish operation stops. Subscribers to this stream must pass this same name when they call `Af2NetStream.play`.  
-`opts` - An optional object specifier for screen publishing. The following screen properties are supported `{ fps: 30, height: 768, width: 1024 }`.
+`opts` - An optional object specifier for screen publishing. The following screen properties are supported `{ fps: 60, height: 768, width: 1024 }`. Default values are { fps: 30, height: 1080, width: 1920 }
 
 **Description**  
 Method; sends streaming audio/video/screen from the client to the server. This method is available only to the publisher of the specified stream. You don’t use this command when you want to let a subscriber play a stream that has already been published. For example, assume you have recorded a stream named 'allAboutMe.' To enable someone to play it back, you need only open a stream for the subscriber to use:
