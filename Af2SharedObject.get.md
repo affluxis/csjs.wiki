@@ -2,7 +2,7 @@
 `SharedObject.get(objectName[, persistence])`  
 
 **Parameters**  
-`objectName` - The name of the object. Spaces are not allowed in a shared object name.
+`objectName` - The name of the object. Spaces are not allowed in a shared object name.  
 `persistence` - An optional value that specifies whether the attributes of the shared object’s data property are persistent remotely. A value of `true` specifies that the shared object is persistent on the server.
 
 **Returns**  
