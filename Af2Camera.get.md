@@ -17,4 +17,4 @@ The following example captures and displays video locally within a `Af2Video` ob
 `myVid.attachVideo(myCam);`
 
 **See also**  
-[Af2Camera.index](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.index), [Af2Camera.names](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.names), [Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), 
+[Af2Camera.index](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.index), [Af2Camera.names](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.names), [Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), [Af2NetStream.attachAudio](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.attachAudio), [Af2System.showSettings](https://github.com/affluxis/af2_cscjs/wiki/Af2System.showSettings), [Af2Video.attachVideo](https://github.com/affluxis/af2_cscjs/wiki/Af2Video.attachVideo)
