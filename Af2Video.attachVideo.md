@@ -7,9 +7,6 @@
 **Description**  
 Method; specifies a video stream (source) to be displayed within the boundaries of the Af2Video object. The video stream is either a Af2NetStream object being displayed by means of the `Af2NetStream.play` command (requires a serer), a Af2Camera object, or undefined. If source is undefined, video is no longer played within the Af2Video object.
 
-**Note**  
-Due to platform limitations, only a single instance of Af2Video with Af2Camera may be used on a non-desktop device.
-
 **Example**  
 The following example plays live video locally, without the need for the server.
 
