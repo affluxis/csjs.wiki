@@ -1,1 +1,9 @@
 This document is designed to be used in conjunction with the information in the online JavaScript Dictionary. To write communication applications, you must be familiar with writing JavaScript in general. Refer to that document for general scripting information, and use this document to add communication functionality to your applications. Entries in this document are alphabetical by class name and then by method, property, or event handler name.
+
+**Note**  
+Due to non-desktop platform limitations/peculiarities, the following rules apply:  
+- Only a single instance of Af2Video with Af2Camera may be used.
+- `Af2NetStream.publish` disables local `Af2Camera` preview with `Af2Video`.
+- The same `Af2Camera.index` is to be used with `Af2NetStream.attachAudio` & `Af2Video.attachVideo`.
+- `Af2Camera.setMode` & `Af2Camera.setQuality` functions have effect only before `Af2NetStream.publish` is called.
+- It is advisable to issue `Af2System.showSettings(0)` command for the user to allow access to local media.
