@@ -28,4 +28,4 @@ The following example illustrates the sequence of steps required to create a non
 `mySO.connect(nc);`
 
 **See also**  
-[Af2NetConnection (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection-(object)), [Af2SharedObject (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject-(object)), [Af2SharedObject.connect](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.connect), 
+[Af2NetConnection (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection-(object)), [Af2SharedObject (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject-(object)), [Af2SharedObject.connect](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.connect), [Af2SharedObject.onSync](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.onSync)
