@@ -19,4 +19,4 @@ The following example sets the current stream to the user’s selection.
 `curStream = so.data.msgList[selected].streamName;`
 
 **See also**  
-
+[Af2SharedObject.onSync](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.onSync), [Af2SharedObject.setProperty](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.setProperty)
