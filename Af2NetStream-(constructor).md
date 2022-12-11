@@ -31,4 +31,4 @@ The following example shows how a publishing client and a subscribing client can
 `myStream.play('myWeddingVideo');`
 
 **See also**  
-[Af2NetConnection (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection-(object)), 
+[Af2NetConnection (object)](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection-(object)), [Af2NetStream.attachAudio](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.attachAudio), [Af2NetStream.attachVideo](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.attachVideo), [Af2NetStream.play](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.play), [Af2NetStream.publish](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.publish), [Af2NetStream.getRenderer](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.getRenderer)
