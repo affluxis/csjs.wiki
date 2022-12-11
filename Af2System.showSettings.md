@@ -4,7 +4,7 @@
 **Parameters**  
 `panel` - An optional number that specifies which capabilities panel to display, as described below.
 
-`0` - Privacy  
+`0` - Camera and Microphone  
 `2` - Microphone  
 `3` - Camera
 
