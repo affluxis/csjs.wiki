@@ -9,4 +9,4 @@ Method; specifies whether incoming video will play on the specified stream. This
 To stop receiving video, pass `false`.
 
 **See also**  
-[Af2NetStream.receiveAudio](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.receiveAudio), [Af2NetStream.receiveAudio](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.receiveAudio)
+[Af2NetStream.receiveAudio](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.receiveAudio)
