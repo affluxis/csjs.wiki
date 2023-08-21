@@ -21,4 +21,4 @@ The following `doConnect()` function uses the Af2NetConnection constructor to cr
 `}`
 
 **See also**  
-[Af2NetConnection.connect](https://github.com/affluxis/af2_sscjs/wiki/Af2NetConnection.connect)
+[Af2NetConnection.connect](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.connect)
