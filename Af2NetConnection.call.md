@@ -13,6 +13,7 @@ Method; invokes a command or method on the server. You must create a server-side
 The following function checks for a message, sends it, then clears the local string.
 
 `function mySend() {`  
+  `var msg = { name: 'affluxis' };`   
   `connection.call('message', false, msg);`   
   `msg = '';`  
 `}`
