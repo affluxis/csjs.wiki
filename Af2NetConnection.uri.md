@@ -5,4 +5,4 @@
 Read-only property; a string representing the target URI that was passed in with `Af2NetConnection.connect`. If `Af2NetConnection.connect` hasn’t yet been called for `myConnection`, this property is `undefined`.
 
 **See also**  
-[Af2Application.onConnect](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.onConnect), [Af2Application.rejectConnection](https://github.com/affluxis/af2_sscjsd/wiki/Af2Application.rejectConnection)
+[Af2Application.onConnect](https://github.com/affluxis/af2_cscjs/wiki/Af2NetConnection.connect)
