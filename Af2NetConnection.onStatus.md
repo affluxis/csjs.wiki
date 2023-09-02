@@ -1,10 +1,10 @@
 **Usage**  
-`myConnection.onStatus = function(infoObject) {`  
+`myConnection.onStatus = function(info) {`  
   `// Your code here`  
 `}`
 
 **Parameters**  
-`infoObject` - A parameter defined according to the status message.
+`info` - A parameter defined according to the status message.
 
 **Description**  
 Event handler; invoked when a status change or error is posted for the `Af2NetConnection` object. If you want to respond to this event handler, you must create a function to process the information object sent by the server.
