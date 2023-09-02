@@ -7,7 +7,7 @@ Read-only property; the current capture width, in pixels. To set a desired value
 **Example**  
 The following line of code displays the current width value.
 
-`console.log(myCam.width);`
+`console.log("Camera width: " + myCam.width);`
 
 **See also**  
 [Af2Camera.setMode](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.setMode), [Af2Camera.height](https://github.com/affluxis/af2_cscjs/wiki/Af2Camera.height)
