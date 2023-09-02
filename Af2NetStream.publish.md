@@ -1,5 +1,5 @@
 **Usage**  
-`mystream.publish(whatToPublish | false[, opts])`  
+`mystream.publish(whatToPublish | false [, opts])`  
 
 **Parameters**  
 `whatToPublish` - A string that identifies the stream. If you pass `false` or an empty string, the publish operation stops. Subscribers to this stream must pass this same name when they call `Af2NetStream.play`.  
