@@ -7,7 +7,7 @@ Read-only property; an integer that specifies the maximum amount of bandwidth th
 **Example**  
 The following example displays microphone's bandwidth.
 
-`console.log("Microphone bandwidth: " + myMic.bandwidth);`
+`console.log('Microphone bandwidth: ' + myMic.bandwidth);`
 
 **See also**  
 [Af2Microphone.setQuality](https://github.com/affluxis/af2_cscjs/wiki/Af2Microphone.setQuality)
