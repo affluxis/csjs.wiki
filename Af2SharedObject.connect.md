@@ -15,7 +15,7 @@ The following example connects to a shared object and initializes it.
   `master = Af2SharedObject.get('master', true);`  
   `master.onSync = function (listVal) {`  
     `getPlayList();`  
-    `trace('SO: ' + so.data[currentPlaylist]);`  
+    `trace('SO: ' + master.data[currentPlaylist]);`  
   `}`  
   `master.connect(con);`  
 `}`
