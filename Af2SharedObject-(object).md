@@ -11,7 +11,7 @@ A shared object can share data among multiple clients in real time. For example,
 The following examples show a few ways shared objects are called within client programs. Note that in order to create a remote shared object, you must first connect to the server.
 
 `// Create a remote shared object that is not persistent on the server`  
-`nc = Af2new NetConnection();`  
+`nc = new Af2NetConnection();`  
 `nc.connect('sudomain.domain.com/chat/room3');`  
 `so = Af2SharedObject.get('users');`  
 `so.connect(nc);`  
