@@ -13,8 +13,8 @@ Event handler; invoked when a remote shared object invokes the `send` command.
 The following example writes data about the result of a `Af2SharedObject.send` command.
 
 `so.onSend = function(info) {`  
-  `console.log += info.method + '\n';`  
-  `console.log += info.parameters + '\n';`  
+  `console.log(info.method);`  
+  `console.log(info.parameters);`  
 `}`
 
 **See also**  
