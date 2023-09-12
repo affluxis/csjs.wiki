@@ -20,8 +20,8 @@ The following example is the client-side code that defines the `doSomething` met
 `connection.connect('subdomain.domain.com/someApp');`  
 `var x = Af2SharedObject.get('foo', true);`  
 `x.connect(connection);`  
-`x.onResult = function(info) {`  
+`x.onSend = function(info) {`  
   `// process the str`  
-  `trace('method: ' + info.method);`  
-  `trace('parameters: ' + info.parameters);`  
+  `console.log('method: ' + info.method);`  
+  `console.log('parameters: ' + info.parameters);`  
 `};`
