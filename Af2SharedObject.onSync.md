@@ -1,6 +1,6 @@
 **Usage**  
 `Af2SharedObject.onSync = function(list) {`  
-  `// Your code here;`  
+  `// Your code here`  
 `};`
 
 **Parameters**  
