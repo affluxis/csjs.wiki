@@ -12,7 +12,6 @@ Method; updates the value of a property in a shared object. If you call `Af2Shar
 This example uses the `Af2SharedObject.setProperty` method to create the property `city` with the value `San Francisco`.
 
 `myInfo = Af2SharedObject.get('foo');`  
-`var addr = myInfo.getProperty('address');`  
 `myInfo.setProperty('city', { name: 'San Francisco' });`  
 
 **See also**  
