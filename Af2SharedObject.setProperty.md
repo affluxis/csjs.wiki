@@ -13,6 +13,3 @@ This example uses the `Af2SharedObject.setProperty` method to create the propert
 
 `myInfo = Af2SharedObject.get('foo');`  
 `myInfo.setProperty('city', { name: 'San Francisco' });`  
-
-**See also**  
-[Af2SharedObject.getProperty](https://github.com/affluxis/af2_cscjs/wiki/Af2SharedObject.data)
