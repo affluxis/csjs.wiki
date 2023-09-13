@@ -1,4 +1,4 @@
-The Af2NetConnection, Af2NetStream, and Af2SharedObject objects provide an onStatus/onResult event handlers that use an information object for providing information, status, or error messages. To respond to this event handler, you must create a function to process the information object, and you must know the format and contents of the information object returned.
+The Af2NetConnection, Af2NetStream, and Af2SharedObject objects provide an onStatus/onSend/onSync event handlers that use an information object for providing information, status, or error messages. To respond to this event handler, you must create a function to process the information object, and you must know the format and contents of the information object returned.
 
 **Af2NetConnection information objects**  
 `Af2NetConnection.Connect.Closed`, status, The connection was successfully closed.  
