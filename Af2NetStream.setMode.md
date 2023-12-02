@@ -12,7 +12,7 @@ Method; sets the playback stream request mode. If the playback stream does not m
 **Example**  
 The following example sets the width, height, and fps based on the user’s input.
 
-`ns.setMode(640, 480, 30);`
+`ns.setMode(480, 640, 30);`
 
 **See also**  
 [Af2NetStream.setQuality](https://github.com/affluxis/af2_cscjs/wiki/Af2NetStream.setQuality)
